@@ -1,0 +1,1513 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>免费电影app下载神器_手机影视下载助手_高清片源播放</title>
+  <meta name="description" content="免费电影app下载神器，提供手机影视下载助手、高清片源播放与安全安装指南，聚合多端片源与离线观看技巧。">
+  <meta name="keywords" content="免费电影app下载神器,手机影视下载助手,高清片源播放,影视下载工具">
+  <meta name="theme-color" content="#1c3f5e">
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <style>
+    :root {
+      --primary-900: #10293d;
+      --primary-800: #173b56;
+      --primary-700: #1c3f5e;
+      --primary-600: #24567c;
+      --primary-500: #2e6f9e;
+      --accent: #e3a23a;
+      --accent-strong: #c9841c;
+      --accent-soft: #fff1d8;
+      --bg: #f3f7fa;
+      --paper: #ffffff;
+      --text: #1b2a36;
+      --muted: #5b6c7a;
+      --line: #d8e1e8;
+      --success: #1e8b65;
+      --shadow: 0 14px 34px rgba(16, 41, 61, 0.12);
+      --radius-lg: 1.35rem;
+      --radius-md: 0.9rem;
+      --max-width: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 8% 0%, rgba(46, 111, 158, 0.11), transparent 30rem),
+        linear-gradient(180deg, #f9fcfe 0%, var(--bg) 34%, #edf3f7 100%);
+      line-height: 1.78;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input {
+      font: inherit;
+    }
+
+    :focus-visible {
+      outline: 3px solid rgba(227, 162, 58, 0.7);
+      outline-offset: 3px;
+    }
+
+    ::selection {
+      color: #fff;
+      background: var(--primary-600);
+    }
+
+    .container {
+      width: min(92vw, var(--max-width));
+      margin-inline: auto;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(16, 41, 61, 0.95);
+      color: #fff;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(12px);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 4.5rem;
+      gap: 1rem;
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+      font-size: 1.08rem;
+    }
+
+    .logo-mark {
+      display: grid;
+      place-items: center;
+      width: 2.2rem;
+      height: 2.2rem;
+      color: var(--primary-900);
+      background: var(--accent);
+      border-radius: 0.7rem;
+      font-size: 1.05rem;
+      box-shadow: 0 6px 18px rgba(227, 162, 58, 0.3);
+    }
+
+    .nav-toggle {
+      display: none;
+      width: 2.75rem;
+      height: 2.4rem;
+      color: #fff;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 0.65rem;
+      cursor: pointer;
+    }
+
+    .main-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.2rem;
+    }
+
+    .main-nav a {
+      padding: 0.55rem 0.8rem;
+      border-radius: 999px;
+      color: #dcebf5;
+      font-size: 0.93rem;
+      transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .main-nav a:hover,
+    .main-nav a:focus-visible {
+      color: var(--primary-900);
+      background: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .hero {
+      padding: 4.9rem 0 4.1rem;
+      color: #fff;
+      background:
+        linear-gradient(115deg, rgba(16, 41, 61, 0.95), rgba(23, 59, 86, 0.88)),
+        url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1800&q=80") center/cover;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -10% -52% 45%;
+      width: 38rem;
+      height: 38rem;
+      border-radius: 50%;
+      background: rgba(227, 162, 58, 0.13);
+      filter: blur(2px);
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.4rem 0.75rem;
+      margin-bottom: 1.2rem;
+      color: #ffe6b9;
+      background: rgba(227, 162, 58, 0.16);
+      border: 1px solid rgba(227, 162, 58, 0.42);
+      border-radius: 999px;
+      font-size: 0.86rem;
+      letter-spacing: 0.08em;
+    }
+
+    .hero h1 {
+      margin: 0 0 1rem;
+      font-size: clamp(2.2rem, 5vw, 4.25rem);
+      line-height: 1.18;
+      letter-spacing: -0.04em;
+    }
+
+    .hero h1 span {
+      color: #ffd27b;
+    }
+
+    .hero-copy {
+      max-width: 43rem;
+      margin: 0;
+      color: #d9e8f2;
+      font-size: clamp(1rem, 1.4vw, 1.12rem);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-top: 1.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.85rem;
+      padding: 0.65rem 1.2rem;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 700;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      color: #152a3b;
+      background: var(--accent);
+      box-shadow: 0 10px 24px rgba(227, 162, 58, 0.28);
+    }
+
+    .btn-ghost {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .hero-panel {
+      padding: 1.3rem;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 1.4rem;
+      backdrop-filter: blur(10px);
+    }
+
+    .hero-panel h2 {
+      margin: 0 0 0.8rem;
+      font-size: 1rem;
+      color: #ffd78f;
+    }
+
+    .metric-list {
+      display: grid;
+      gap: 0.8rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .metric-list li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.78rem 0.9rem;
+      background: rgba(8, 25, 38, 0.28);
+      border-radius: 0.85rem;
+      color: #dceaf3;
+    }
+
+    .metric-list strong {
+      color: #fff;
+      white-space: nowrap;
+    }
+
+    section {
+      scroll-margin-top: 5.5rem;
+      padding: 4rem 0;
+    }
+
+    .section-heading {
+      max-width: 48rem;
+      margin-bottom: 2rem;
+    }
+
+    .section-kicker {
+      display: block;
+      margin-bottom: 0.45rem;
+      color: var(--primary-600);
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+    }
+
+    h2 {
+      margin: 0 0 0.8rem;
+      color: var(--primary-900);
+      font-size: clamp(1.65rem, 3vw, 2.35rem);
+      line-height: 1.28;
+      letter-spacing: -0.025em;
+    }
+
+    h3 {
+      margin: 0 0 0.55rem;
+      color: var(--primary-800);
+      font-size: 1.15rem;
+      line-height: 1.42;
+    }
+
+    p {
+      margin: 0 0 1rem;
+      color: var(--muted);
+    }
+
+    .search-band {
+      margin-top: -1.3rem;
+      position: relative;
+      z-index: 3;
+    }
+
+    .search-card {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 0.8rem;
+      padding: 1.05rem;
+      background: var(--paper);
+      border: 1px solid rgba(16, 41, 61, 0.08);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow);
+    }
+
+    .search-input-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0 1rem;
+      background: #f4f8fb;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      color: var(--primary-600);
+    }
+
+    .search-input-wrap input {
+      width: 100%;
+      min-height: 2.85rem;
+      color: var(--text);
+      background: transparent;
+      border: 0;
+      outline: 0;
+    }
+
+    .search-card button {
+      min-height: 2.85rem;
+      padding-inline: 1.35rem;
+      color: #fff;
+      background: var(--primary-600);
+      border: 0;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .search-card button:hover {
+      background: var(--primary-700);
+    }
+
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin: 1.2rem 0 1.5rem;
+    }
+
+    .filter-btn {
+      padding: 0.48rem 0.9rem;
+      color: var(--primary-700);
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      color: #fff;
+      background: var(--primary-600);
+      border-color: var(--primary-600);
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    .card {
+      overflow: hidden;
+      background: var(--paper);
+      border: 1px solid rgba(16, 41, 61, 0.09);
+      border-radius: var(--radius-lg);
+      box-shadow: 0 5px 18px rgba(16, 41, 61, 0.06);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(46, 111, 158, 0.35);
+      box-shadow: var(--shadow);
+    }
+
+    .card-media {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: linear-gradient(135deg, #dce8f1, #c8d9e5);
+    }
+
+    .card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .card:hover .card-media img {
+      transform: scale(1.045);
+    }
+
+    .card-badge {
+      position: absolute;
+      left: 0.8rem;
+      bottom: 0.8rem;
+      padding: 0.28rem 0.65rem;
+      color: #fff;
+      background: rgba(16, 41, 61, 0.84);
+      border-radius: 999px;
+      font-size: 0.78rem;
+      backdrop-filter: blur(6px);
+    }
+
+    .card-body {
+      padding: 1.2rem;
+    }
+
+    .card-body p {
+      margin-bottom: 0.85rem;
+      font-size: 0.94rem;
+    }
+
+    .card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      color: #6c7e8d;
+      font-size: 0.83rem;
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .mini-btn {
+      padding: 0.38rem 0.72rem;
+      color: var(--primary-700);
+      background: #edf5fa;
+      border: 1px solid #d5e3ed;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.82rem;
+      font-weight: 700;
+      transition: all 0.2s ease;
+    }
+
+    .mini-btn:hover {
+      color: #fff;
+      background: var(--primary-600);
+      border-color: var(--primary-600);
+    }
+
+    .mini-btn.liked {
+      color: #fff;
+      background: var(--accent-strong);
+      border-color: var(--accent-strong);
+    }
+
+    .mini-btn.saved {
+      color: #fff;
+      background: var(--success);
+      border-color: var(--success);
+    }
+
+    .empty-state {
+      display: none;
+      padding: 2rem;
+      text-align: center;
+      color: var(--muted);
+      background: #fff;
+      border: 1px dashed #bfced9;
+      border-radius: var(--radius-md);
+    }
+
+    .empty-state.show {
+      display: block;
+    }
+
+    .split-panel {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 2.2rem;
+      align-items: center;
+      padding: 1.3rem;
+      background: var(--paper);
+      border: 1px solid rgba(16, 41, 61, 0.08);
+      border-radius: 1.5rem;
+      box-shadow: 0 8px 26px rgba(16, 41, 61, 0.07);
+    }
+
+    .split-media {
+      overflow: hidden;
+      border-radius: 1.1rem;
+    }
+
+    .split-media img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .check-list {
+      display: grid;
+      gap: 0.8rem;
+      margin: 1.2rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .check-list li {
+      position: relative;
+      padding: 0.85rem 0.95rem 0.85rem 2.6rem;
+      background: #f4f8fb;
+      border-radius: 0.8rem;
+      color: #344958;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0.9rem;
+      top: 0.85rem;
+      display: grid;
+      place-items: center;
+      width: 1.15rem;
+      height: 1.15rem;
+      color: #fff;
+      background: var(--primary-600);
+      border-radius: 50%;
+      font-size: 0.76rem;
+      font-weight: 800;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1rem;
+      counter-reset: step;
+    }
+
+    .step-card {
+      position: relative;
+      padding: 1.35rem 1.15rem 1.25rem;
+      background: var(--paper);
+      border: 1px solid rgba(16, 41, 61, 0.09);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+    }
+
+    .step-card::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      top: 0.3rem;
+      right: 0.7rem;
+      color: rgba(46, 111, 158, 0.13);
+      font-size: 3.6rem;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .step-card h3,
+    .step-card p {
+      position: relative;
+      z-index: 1;
+    }
+
+    .insight-list {
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    .insight-item {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 1rem;
+      padding: 1rem;
+      background: var(--paper);
+      border: 1px solid rgba(16, 41, 61, 0.08);
+      border-radius: var(--radius-md);
+    }
+
+    .insight-item time {
+      color: var(--primary-600);
+      font-size: 0.83rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .insight-item p {
+      margin: 0;
+      font-size: 0.94rem;
+    }
+
+    .faq-grid {
+      display: grid;
+      gap: 0.8rem;
+    }
+
+    details {
+      background: var(--paper);
+      border: 1px solid rgba(16, 41, 61, 0.1);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1rem 1.15rem;
+      color: var(--primary-800);
+      cursor: pointer;
+      font-weight: 800;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      color: var(--primary-600);
+      font-size: 1.35rem;
+      line-height: 1;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details .answer {
+      padding: 0 1.15rem 1.05rem;
+      color: var(--muted);
+    }
+
+    .cta-band {
+      padding: 1.6rem;
+      color: #fff;
+      background: linear-gradient(135deg, var(--primary-800), var(--primary-500));
+      border-radius: 1.6rem;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 1.5rem;
+      align-items: center;
+      box-shadow: var(--shadow);
+    }
+
+    .cta-band h2 {
+      color: #fff;
+      margin-bottom: 0.5rem;
+    }
+
+    .cta-band p {
+      margin: 0;
+      color: #dbeaf4;
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+    }
+
+    .site-footer {
+      margin-top: 2rem;
+      padding: 2.3rem 0 1.7rem;
+      color: #c8dae7;
+      background: var(--primary-900);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 2rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .site-footer h3 {
+      color: #fff;
+      font-size: 1rem;
+      margin-bottom: 0.7rem;
+    }
+
+    .site-footer p,
+    .site-footer li {
+      color: #aec5d5;
+      font-size: 0.9rem;
+    }
+
+    .site-footer ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .site-footer li {
+      margin-bottom: 0.45rem;
+    }
+
+    .site-footer a:hover {
+      color: #ffd27b;
+    }
+
+    .copyright {
+      padding-top: 1.1rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.6rem;
+      color: #8faabd;
+      font-size: 0.82rem;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 1.5rem;
+      z-index: 100;
+      padding: 0.72rem 1rem;
+      color: #fff;
+      background: var(--primary-900);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 999px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.22);
+      opacity: 0;
+      pointer-events: none;
+      transform: translate(-50%, 16px);
+      transition: opacity 0.24s ease, transform 0.24s ease;
+      font-size: 0.9rem;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translate(-50%, 0);
+    }
+
+    .back-top {
+      position: fixed;
+      right: 1.2rem;
+      bottom: 1.2rem;
+      z-index: 40;
+      display: grid;
+      place-items: center;
+      width: 2.85rem;
+      height: 2.85rem;
+      color: #fff;
+      background: var(--primary-600);
+      border: 0;
+      border-radius: 50%;
+      box-shadow: 0 8px 22px rgba(16, 41, 61, 0.26);
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(12px);
+      transition: all 0.22s ease;
+    }
+
+    .back-top.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 80;
+      display: none;
+      place-items: center;
+      padding: 1rem;
+      background: rgba(8, 23, 35, 0.68);
+      backdrop-filter: blur(5px);
+    }
+
+    .modal-backdrop.open {
+      display: grid;
+    }
+
+    .modal {
+      width: min(92vw, 34rem);
+      max-height: 88vh;
+      overflow: auto;
+      padding: 1.4rem;
+      background: #fff;
+      border-radius: 1.2rem;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
+    }
+
+    .modal h3 {
+      margin-bottom: 0.6rem;
+    }
+
+    .modal-close {
+      float: right;
+      width: 2.2rem;
+      height: 2.2rem;
+      color: var(--primary-800);
+      background: #eef4f8;
+      border: 0;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1.1rem;
+    }
+
+    .comment-demo {
+      margin-top: 1.2rem;
+      padding: 1.1rem;
+      background: #f4f8fb;
+      border-radius: 1rem;
+    }
+
+    .comment-demo textarea {
+      width: 100%;
+      min-height: 6rem;
+      padding: 0.75rem;
+      margin: 0.55rem 0;
+      color: var(--text);
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 0.7rem;
+      resize: vertical;
+    }
+
+    .comment-demo .btn-primary {
+      box-shadow: none;
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-panel {
+        max-width: 42rem;
+      }
+
+      .card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .steps-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-toggle {
+        display: inline-grid;
+        place-items: center;
+      }
+
+      .main-nav {
+        position: absolute;
+        top: 4.5rem;
+        right: 4vw;
+        left: 4vw;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 0.75rem;
+        background: var(--primary-900);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 0.9rem;
+        box-shadow: 0 16px 36px rgba(0, 0, 0, 0.22);
+      }
+
+      .main-nav.open {
+        display: flex;
+      }
+
+      .main-nav a {
+        padding: 0.72rem 0.85rem;
+        border-radius: 0.65rem;
+      }
+
+      .hero {
+        padding: 3.6rem 0 3.5rem;
+      }
+
+      .search-card {
+        grid-template-columns: 1fr;
+      }
+
+      .split-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cta-band {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 1.4rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      section {
+        padding: 3rem 0;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .search-card button {
+        width: 100%;
+      }
+
+      .insight-item {
+        grid-template-columns: 1fr;
+        gap: 0.35rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "免费电影app下载神器",
+        "url": "https://example.com/",
+        "inLanguage": "zh-CN",
+        "description": "提供手机影视下载助手、高清片源播放与安全安装指南，聚合多端片源与离线观看技巧。"
+      },
+      {
+        "@type": "Organization",
+        "name": "免费电影app下载神器",
+        "url": "https://example.com/",
+        "logo": "https://example.com/logo.png",
+        "sameAs": []
+      }
+    ]
+  }
+  </script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="#top" aria-label="免费电影app下载神器首页">
+        <span class="logo-mark" aria-hidden="true">影</span>
+        <span>免费电影app下载神器</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="展开或收起导航" aria-expanded="false" aria-controls="mainNav">☰</button>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#tools">工具精选</a>
+        <a href="#guide">下载指南</a>
+        <a href="#compare">功能对比</a>
+        <a href="#insight">片源资讯</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">2026 移动观影工具观察</span>
+          <h1 id="heroTitle">免费电影app下载神器，让<span>高清片源</span>更近一步</h1>
+          <p class="hero-copy">
+            面向安卓与多端用户的影视下载助手参考站。围绕手机影视下载助手、高清片源播放、离线缓存与安装安全，整理可核验的实用信息、功能差异和常见问题，让每一次找片、收藏与观看都更从容。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#tools">查看工具精选</a>
+            <a class="btn btn-ghost" href="#guide">阅读下载指南</a>
+          </div>
+        </div>
+        <aside class="hero-panel" aria-label="平台核心数据">
+          <h2>平台信息速览</h2>
+          <ul class="metric-list">
+            <li><span>片源类型整理</span><strong>4 类</strong></li>
+            <li><span>下载流程要点</span><strong>6 步</strong></li>
+            <li><span>常见问题解答</span><strong>8 条</strong></li>
+            <li><span>安全核验重点</span><strong>5 项</strong></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <div class="container search-band" aria-label="工具搜索">
+      <div class="search-card">
+        <label class="search-input-wrap">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="搜索下载工具、片源类型或功能关键词" aria-label="搜索下载工具、片源类型或功能关键词">
+        </label>
+        <button id="searchButton" type="button">筛选结果</button>
+      </div>
+    </div>
+
+    <section id="tools" aria-labelledby="toolsTitle">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">TOOL COLLECTION</span>
+          <h2 id="toolsTitle">免费电影app下载神器：按使用场景精选</h2>
+          <p>
+            不同用户对“下载神器”的需求并不相同：有人重视移动端轻量安装，有人关注高清片源播放与字幕匹配，也有人更看重离线缓存、收藏同步和下载任务管理。以下内容从功能定位、适用人群与使用注意展开，帮助读者建立清晰的选择路径。
+          </p>
+        </div>
+
+        <div class="filter-row" role="tablist" aria-label="工具标签筛选">
+          <button class="filter-btn active" type="button" data-filter="all">全部场景</button>
+          <button class="filter-btn" type="button" data-filter="安卓">安卓下载</button>
+          <button class="filter-btn" type="button" data-filter="高清">高清播放</button>
+          <button class="filter-btn" type="button" data-filter="离线">离线缓存</button>
+          <button class="filter-btn" type="button" data-filter="管理">任务管理</button>
+        </div>
+
+        <div class="card-grid" id="toolGrid">
+          <article class="card" data-tags="安卓 管理">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80" alt="安卓手机展示影视下载任务列表与收藏管理界面" loading="lazy">
+              <span class="card-badge">安卓下载</span>
+            </div>
+            <div class="card-body">
+              <h3>轻量任务型下载助手</h3>
+              <p>强调下载队列、断点续传与空间提醒，适合经常在通勤途中安排缓存任务的移动端用户。界面信息层级较清晰，操作路径偏短。</p>
+              <div class="card-meta"><span>适合：安卓 管理</span><span>关注：稳定性</span></div>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" type="button">👍 点赞 <span class="count">128</span></button>
+                <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="高清 离线">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=80" alt="影院银幕画面与高清片源播放场景" loading="lazy">
+              <span class="card-badge">高清片源</span>
+            </div>
+            <div class="card-body">
+              <h3>高清片源播放与缓存套件</h3>
+              <p>围绕分辨率选择、解码兼容与字幕加载进行优化说明，适合偏好大屏投屏和稳定播放体验的用户，离线观看也能保留清晰度设置。</p>
+              <div class="card-meta"><span>适合：高清 离线</span><span>关注：解码</span></div>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" type="button">👍 点赞 <span class="count">96</span></button>
+                <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="离线 管理">
+            <div class="card-media">
+              <img src="https://images.unsplash.com/photo-1586899028174-e7098604235b?auto=format&fit=crop&w=900&q=80" alt="手机离线缓存影片并管理下载片单的操作场景" loading="lazy">
+              <span class="card-badge">离线缓存</span>
+            </div>
+            <div class="card-body">
+              <h3>离线片单收藏工具</h3>
+              <p>以片单收藏、下载进度和清晰度偏好为核心，适合旅行、出差或网络不稳定场景。支持按类型整理缓存内容，便于后续查找。</p>
+              <div class="card-meta"><span>适合：离线 管理</span><span>关注：整理</span></div>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" type="button">👍 点赞 <span class="count">74</span></button>
+                <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="empty-state" id="emptyState">没有找到匹配的工具条目，请尝试“安卓”“高清”“离线”或“管理”等关键词。</div>
+      </div>
+    </section>
+
+    <section id="guide" aria-labelledby="guideTitle">
+      <div class="container">
+        <div class="split-panel">
+          <div class="split-media">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=1000&q=80" alt="用户通过手机安装影视下载工具并检查权限设置" loading="lazy">
+          </div>
+          <div>
+            <span class="section-kicker">DOWNLOAD GUIDE</span>
+            <h2 id="guideTitle">安全下载与安装：先看来源，再选清晰度</h2>
+            <p>
+              在搜索免费电影app下载神器时，真正值得优先确认的并不是“安装包体积小”，而是来源是否清楚、权限是否合理、版本是否与设备系统匹配。一个可靠的手机影视下载助手，应当让下载过程可中断、可恢复、可清理，也能明确提示空间占用与网络消耗。
+            </p>
+            <ul class="check-list">
+              <li>核对应用名称、版本号与开发者信息，避免误装同名仿冒包。</li>
+              <li>只授予与下载、存储和网络相关的必要权限，谨慎处理通讯录等无关请求。</li>
+              <li>优先选择高清片源播放与离线缓存分离管理的方式，减少重复占用。</li>
+              <li>下载完成后检查文件完整性，播放异常时清理冗余缓存。</li>
+              <li>定期更新下载工具，保留个人片单备份，降低版本迁移成本。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="compare" aria-labelledby="compareTitle">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">FUNCTION CHECK</span>
+          <h2 id="compareTitle">四步判断一款影视下载工具是否好用</h2>
+          <p>
+            工具是否顺手，往往体现在细节里：搜索路径是否短、下载任务是否可控、播放解码是否稳定、离线内容是否容易找回。下面四个步骤可作为日常筛选和对比的参考。
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <h3>查来源</h3>
+            <p>先确认版本来源与发布信息，再看安装包大小和更新时间，避免把“免费”误解为低质量。</p>
+          </article>
+          <article class="step-card">
+            <h3>看任务</h3>
+            <p>下载列表应能显示进度、速度、暂停与续传状态，任务较多时仍可清晰管理。</p>
+          </article>
+          <article class="step-card">
+            <h3>试播放</h3>
+            <p>抽查高清片源的解码、音轨、字幕与倍速播放，确认不同网络环境下的稳定性。</p>
+          </article>
+          <article class="step-card">
+            <h3>管离线</h3>
+            <p>检查缓存文件是否可按片名和大小筛选，删除后空间是否及时释放，减少手机负担。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="insight" aria-labelledby="insightTitle">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">USER INSIGHTS</span>
+          <h2 id="insightTitle">片源资讯与使用体验观察</h2>
+          <p>
+            从用户反馈与功能趋势看，移动端观影工具正在从单一“下载入口”转向片单管理、播放兼容与隐私提示并重的综合工具。以下资讯围绕高清片源播放和手机影视下载助手的使用体验展开。
+          </p>
+        </div>
+
+        <div class="insight-list">
+          <article class="insight-item">
+            <time datetime="2026-12-03">2026-12-03</time>
+            <p><strong>解码兼容成为选择重点。</strong>更多用户开始关注工具对不同封装格式、音轨与字幕的支持情况，稳定性比界面装饰更影响长期体验。</p>
+          </article>
+          <article class="insight-item">
+            <time datetime="2026-11-26">2026-11-26</time>
+            <p><strong>离线缓存更重视空间管理。</strong>清晰度选择、批量清理和重复任务提醒，正在成为用户判断影视下载工具是否成熟的关键指标。</p>
+          </article>
+          <article class="insight-item">
+            <time datetime="2026-11-18">2026-11-18</time>
+            <p><strong>安装安全提示受到关注。</strong>应用来源、权限说明和版本更新记录越透明，越容易获得用户信任，也便于在换机时迁移收藏与任务。</p>
+          </article>
+          <article class="insight-item">
+            <time datetime="2026-11-09">2026-11-09</time>
+            <p><strong>片单收藏与下载任务逐步打通。</strong>用户希望从收藏到缓存、从缓存到播放形成连续路径，减少反复搜索和手动记录。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faqTitle">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-kicker">FAQ</span>
+          <h2 id="faqTitle">免费电影app下载神器常见问题</h2>
+          <p>关于下载、播放、缓存和安装安全的高频问题，以下给出简洁且便于操作的说明。</p>
+        </div>
+
+        <div class="faq-grid">
+          <details open>
+            <summary>下载工具安装后提示权限过多，应该怎么处理？</summary>
+            <div class="answer">优先检查是否仅请求存储、网络等与下载相关的基础权限。若出现通讯录、短信等与观影无关的权限请求，应谨慎继续，并换用来源更清晰的版本。</div>
+          </details>
+          <details>
+            <summary>高清片源播放卡顿，先排查什么？</summary>
+            <div class="answer">可依次检查网络稳定性、存储剩余空间、解码方式与缓存文件完整性。部分设备对高码率片源较敏感，适当降低清晰度或切换硬解/软解往往更有效。</div>
+          </details>
+          <details>
+            <summary>如何管理手机影视下载助手产生的缓存？</summary>
+            <div class="answer">建议按片名、时间与文件大小建立清理习惯，保留正在使用的离线内容，删除已看完或重复缓存的版本，避免下载目录长期堆积。</div>
+          </details>
+          <details>
+            <summary>换手机后，收藏和下载记录能否恢复？</summary>
+            <div class="answer">取决于工具是否提供账号同步或本地备份。若没有同步功能，可在旧设备中导出片单与设置，再在新设备重新建立任务，减少重复整理。</div>
+          </details>
+          <details>
+            <summary>为什么同一片源在不同设备上的播放效果不同？</summary>
+            <div class="answer">屏幕尺寸、解码芯片、系统版本和网络环境都会影响体验。选择与设备兼容的清晰度与音轨，并保持播放器更新，通常能提升稳定性。</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="ctaTitle">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2 id="ctaTitle">把推荐工具和安装要点加入你的收藏</h2>
+            <p>复制本页链接分享给正在挑选手机影视下载助手的朋友，或直接打开讨论区记录你的使用问题。</p>
+          </div>
+          <div class="cta-actions">
+            <button class="btn btn-primary" id="copyLinkBtn" type="button">复制页面链接</button>
+            <button class="btn btn-ghost" id="commentBtn" type="button">展开讨论</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>免费电影app下载神器</h3>
+          <p>围绕手机影视下载助手、高清片源播放与离线观看体验，提供工具观察、下载指南和常见问题参考。内容以信息整理和使用说明为主，请根据设备环境与相关规范自行判断。</p>
+        </div>
+        <div>
+          <h3>站内导航</h3>
+          <ul>
+            <li><a href="#tools">工具精选</a></li>
+            <li><a href="#guide">下载指南</a></li>
+            <li><a href="#compare">功能对比</a></li>
+            <li><a href="#insight">片源资讯</a></li>
+            <li><a href="#faq">常见问题</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>使用提示</h3>
+          <ul>
+            <li>核对应用来源与版本信息</li>
+            <li>合理授予安装权限</li>
+            <li>定期清理离线缓存</li>
+            <li>播放异常先检查解码兼容</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        <span>© 2026 免费电影app下载神器 · 手机影视下载助手参考站</span>
+        <span>内容更新：2026-12-03</span>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="modal-backdrop" id="commentModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="commentModalTitle">
+      <button class="modal-close" id="closeCommentModal" type="button" aria-label="关闭讨论弹窗">×</button>
+      <h3 id="commentModalTitle">讨论与使用反馈</h3>
+      <p>分享你遇到的问题，或记录一款影视下载工具在安卓下载、高清片源播放、离线缓存与任务管理方面的实际表现。</p>
+      <div class="comment-demo">
+        <label for="commentText">写下你的使用观察</label>
+        <textarea id="commentText" placeholder="例如：高清片源在切换音轨时更稳定，离线任务列表也容易整理……"></textarea>
+        <button class="btn btn-primary" id="submitComment" type="button">提交反馈</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const navToggle = document.querySelector('.nav-toggle');
+      const mainNav = document.getElementById('mainNav');
+
+      navToggle.addEventListener('click', function () {
+        const isOpen = mainNav.classList.toggle('open');
+        navToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      mainNav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          mainNav.classList.remove('open');
+          navToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      const searchInput = document.getElementById('searchInput');
+      const searchButton = document.getElementById('searchButton');
+      const cards = Array.from(document.querySelectorAll('#toolGrid .card'));
+      const emptyState = document.getElementById('emptyState');
+      const filterButtons = Array.from(document.querySelectorAll('.filter-btn'));
+      let activeFilter = 'all';
+
+      function applyFilters() {
+        const keyword = searchInput.value.trim().toLowerCase();
+        let visibleCount = 0;
+
+        cards.forEach(function (card) {
+          const tags = (card.dataset.tags || '').toLowerCase();
+          const content = card.textContent.toLowerCase();
+          const matchesFilter = activeFilter === 'all' || tags.includes(activeFilter.toLowerCase());
+          const matchesKeyword = !keyword || tags.includes(keyword) || content.includes(keyword);
+
+          if (matchesFilter && matchesKeyword) {
+            card.style.display = '';
+            visibleCount += 1;
+          } else {
+            card.style.display = 'none';
+          }
+        });
+
+        emptyState.classList.toggle('show', visibleCount === 0);
+      }
+
+      filterButtons.forEach(function (button) {
+        button.addEventListener('click', function () {
+          filterButtons.forEach(function (btn) {
+            btn.classList.remove('active');
+          });
+          button.classList.add('active');
+          activeFilter = button.dataset.filter || 'all';
+          applyFilters();
+        });
+      });
+
+      searchButton.addEventListener('click', applyFilters);
+      searchInput.addEventListener('input', applyFilters);
+      searchInput.addEventListener('keydown', function (event) {
+        if (event.key === 'Enter') {
+          event.preventDefault();
+          applyFilters();
+        }
+      });
+
+      document.querySelectorAll('.like-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const countEl = btn.querySelector('.count');
+          let count = Number(countEl.textContent);
+          const liked = btn.classList.toggle('liked');
+
+          if (liked) {
+            count += 1;
+            btn.setAttribute('aria-pressed', 'true');
+            showToast('已点赞，感谢反馈');
+          } else {
+            count -= 1;
+            btn.setAttribute('aria-pressed', 'false');
+            showToast('已取消点赞');
+          }
+          countEl.textContent = String(count);
+        });
+      });
+
+      document.querySelectorAll('.save-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const saved = btn.classList.toggle('saved');
+          btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+          btn.setAttribute('aria-pressed', String(saved));
+          showToast(saved ? '已加入收藏' : '已取消收藏');
+        });
+      });
+
+      const toast = document.getElementById('toast');
+      let toastTimer;
+
+      function showToast(message) {
+        toast.textContent = message;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove('show');
+        }, 2200);
+      }
+
+      const copyLinkBtn = document.getElementById('copyLinkBtn');
+      copyLinkBtn.addEventListener('click', function () {
+        const url = window.location.href;
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(url).then(function () {
+            showToast('页面链接已复制');
+          }).catch(function () {
+            showToast('复制失败，请手动复制地址');
+          });
+        } else {
+          const temporary = document.createElement('textarea');
+          temporary.value = url;
+          temporary.style.position = 'fixed';
+          temporary.style.opacity = '0';
+          document.body.appendChild(temporary);
+          temporary.select();
+          try {
+            document.execCommand('copy');
+            showToast('页面链接已复制');
+          } catch (error) {
+            showToast('复制失败，请手动复制地址');
+          }
+          document.body.removeChild(temporary);
+        }
+      });
+
+      const backTop = document.getElementById('backTop');
+      window.addEventListener('scroll', function () {
+        backTop.classList.toggle('show', window.scrollY > 560);
+      }, { passive: true });
+
+      backTop.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      const commentBtn = document.getElementById('commentBtn');
+      const commentModal = document.getElementById('commentModal');
+      const closeCommentModal = document.getElementById('closeCommentModal');
+      const submitComment = document.getElementById('submitComment');
+      const commentText = document.getElementById('commentText');
+
+      function openCommentModal() {
+        commentModal.classList.add('open');
+        commentModal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+        setTimeout(function () {
+          commentText.focus();
+        }, 80);
+      }
+
+      function closeComment() {
+        commentModal.classList.remove('open');
+        commentModal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      commentBtn.addEventListener('click', openCommentModal);
+      closeCommentModal.addEventListener('click', closeComment);
+
+      commentModal.addEventListener('click', function (event) {
+        if (event.target === commentModal) {
+          closeComment();
+        }
+      });
+
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && commentModal.classList.contains('open')) {
+          closeComment();
+        }
+      });
+
+      submitComment.addEventListener('click', function () {
+        if (!commentText.value.trim()) {
+          showToast('请先写下使用观察');
+          commentText.focus();
+          return;
+        }
+        commentText.value = '';
+        closeComment();
+        showToast('反馈已提交，感谢分享');
+      });
+    })();
+  </script>
+</body>
+</html>
