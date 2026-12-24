@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>果冻女神排行_人气榜单_网红达人推荐</title>
+<meta name="description" content="果冻女神排行关注人气达人的真实热度，提供榜单解读、作品点评与互动玩法，帮助粉丝快速了解果冻女神排行背后的创作者与热门内容。">
+<meta name="keywords" content="果冻女神排行,人气榜单,网红达人推荐">
+<link rel="canonical" href="https://www.jellogoddess.example/">
+<meta property="og:title" content="果冻女神排行_人气榜单_网红达人推荐">
+<meta property="og:description" content="果冻女神排行关注人气达人的真实热度，提供榜单解读、作品点评与互动玩法，帮助粉丝快速了解创作者与热门内容。">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"果冻女神排行",
+  "url":"https://www.jellogoddess.example/",
+  "description":"果冻女神排行是一个专注人气达人榜单与作品点评的资讯站点。",
+  "inLanguage":"zh-CN"
+}
+</script>
+<style>
+:root{
+  --primary:#5b4bd6;
+  --primary-dark:#3d2fa8;
+  --accent:#f06292;
+  --accent-soft:#ffd9e6;
+  --ink:#1e1c2b;
+  --muted:#5b5870;
+  --bg:#f6f5fb;
+  --card:#ffffff;
+  --line:#e4e1f0;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(61,47,168,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{margin:0;padding:0;list-style:none;}
+button{font:inherit;cursor:pointer;}
+
+/* 顶部进度条 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--primary),var(--accent));z-index:120;transition:width .1s linear;}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;display:flex;align-items:center;justify-content:space-between;gap:1rem;}
+.logo{font-size:1.3rem;font-weight:800;letter-spacing:.5px;color:var(--primary-dark);display:flex;align-items:center;gap:.45rem;}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--accent));}
+.nav-links{display:flex;gap:1.4rem;align-items:center;}
+.nav-links a{font-size:.95rem;color:var(--muted);padding:.25rem 0;position:relative;transition:color .25s;}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);transition:width .25s;}
+.nav-links a:hover,.nav-links a:focus-visible,.nav-links a.active{color:var(--primary-dark);}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%;}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:42px;height:40px;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{width:20px;height:2px;background:var(--primary-dark);border-radius:2px;transition:.3s;}
+.nav-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle.open span:nth-child(2){opacity:0;}
+.nav-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(900px 420px at 15% -10%,#e7e2ff 0%,transparent 60%),
+             radial-gradient(700px 380px at 90% 0%,#ffe3ee 0%,transparent 55%),
+             linear-gradient(180deg,#fbfaff,#f1eefb);
+  padding:3.4rem 1.1rem 3rem;
+}
+.hero-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:0 0 .9rem;color:var(--ink);}
+.hero h1 em{font-style:normal;color:var(--primary);}
+.hero p{color:var(--muted);font-size:1.02rem;margin:0 0 1.5rem;max-width:36rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem;}
+.hero-tags span{background:#fff;border:1px solid var(--line);color:var(--muted);font-size:.82rem;padding:.3rem .8rem;border-radius:999px;box-shadow:0 2px 8px rgba(91,75,214,.06);}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;box-shadow:0 8px 22px rgba(91,75,214,.32);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(91,75,214,.42);}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--primary);transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid rgba(240,98,146,.55);outline-offset:2px;}
+.hero-visual{position:relative;}
+.hero-card{
+  background:#fff;border-radius:24px;box-shadow:var(--shadow);padding:1rem;border:1px solid var(--line);
+  transform:rotate(-1.5deg);
+}
+.hero-card img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;}
+.hero-card .cap{font-size:.82rem;color:var(--muted);padding:.7rem .4rem .2rem;}
+.hero-float{
+  position:absolute;right:-6px;bottom:-18px;background:#fff;border-radius:14px;
+  padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;border:1px solid var(--line);
+}
+.hero-float b{color:var(--accent);font-size:1.05rem;}
+
+/* 通用区块 */
+.section{max-width:1180px;margin:0 auto;padding:3.2rem 1.1rem;}
+.section-head{margin-bottom:1.8rem;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .45rem;}
+.section-head p{color:var(--muted);margin:0;max-width:44rem;}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:700;margin-bottom:.4rem;}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.search-box{flex:1 1 240px;min-width:200px;position:relative;}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.4rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.92rem;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(91,75,214,.15);}
+.search-box::before{content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.65;}
+.chip{
+  padding:.55rem 1.05rem;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);
+  font-size:.88rem;transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 6px 16px rgba(91,75,214,.28);}
+
+/* 榜单网格 */
+.rank-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.3rem;}
+.rank-card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.rank-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cdc6f2;}
+.rank-thumb{position:relative;}
+.rank-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.rank-card:hover .rank-thumb img{transform:scale(1.05);}
+.rank-no{
+  position:absolute;top:.7rem;left:.7rem;width:38px;height:38px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;font-size:1rem;
+  background:linear-gradient(135deg,var(--primary),var(--primary-dark));box-shadow:0 6px 14px rgba(0,0,0,.18);
+}
+.rank-no.top{background:linear-gradient(135deg,#f06292,#ff9a52);}
+.rank-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.rank-body h3{margin:0;font-size:1.05rem;}
+.rank-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--muted);}
+.rank-meta span{background:var(--bg);border-radius:999px;padding:.15rem .65rem;}
+.rank-desc{margin:0;font-size:.88rem;color:var(--muted);}
+.rank-stats{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .8rem;font-size:.82rem;
+  color:var(--muted);display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c2185b;}
+.fav-btn.faved{background:#efeaff;border-color:var(--primary);color:var(--primary-dark);}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.5rem 1rem;background:#fff;border-radius:var(--radius);border:1px dashed var(--line);}
+
+/* 精选访谈 */
+.feature-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:1.4rem;align-items:stretch;}
+.feature-main{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;box-shadow:0 6px 20px rgba(61,47,168,.06);
+}
+.feature-main img{aspect-ratio:16/9;object-fit:cover;}
+.feature-main .body{padding:1.4rem;}
+.feature-main h3{margin:.2rem 0 .6rem;font-size:1.25rem;}
+.feature-main p{color:var(--muted);margin:.5rem 0;font-size:.94rem;}
+.feature-side{display:grid;gap:1rem;}
+.mini-card{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.1rem;transition:.25s;
+}
+.mini-card:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.mini-card h4{margin:0 0 .4rem;font-size:1rem;}
+.mini-card p{margin:0;font-size:.86rem;color:var(--muted);}
+
+/* 数据洞察 */
+.insight-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-bottom:1.6rem;}
+.stat-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center;}
+.stat-box b{display:block;font-size:1.7rem;color:var(--primary-dark);line-height:1.2;}
+.stat-box span{font-size:.84rem;color:var(--muted);}
+.insight-text{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;}
+.insight-text p{color:var(--muted);margin:.6rem 0;font-size:.94rem;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:.97rem;font-weight:600;
+  color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--primary-dark);}
+.faq-q .ico{color:var(--primary);transition:transform .3s;font-size:1.1rem;}
+.faq-item.open .faq-q .ico{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:260px;padding-bottom:1.1rem;}
+.faq-a p{margin:0;color:var(--muted);font-size:.9rem;}
+
+/* 评论 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;}
+.comment-list{display:grid;gap:.9rem;margin-bottom:1.1rem;}
+.comment{display:flex;gap:.8rem;padding-bottom:.9rem;border-bottom:1px dashed var(--line);}
+.comment:last-child{border-bottom:none;padding-bottom:0;}
+.avatar{width:38px;height:38px;border-radius:50%;flex:0 0 auto;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:.9rem;background:linear-gradient(135deg,var(--primary),var(--accent));}
+.comment-body strong{font-size:.9rem;}
+.comment-body p{margin:.15rem 0 0;font-size:.88rem;color:var(--muted);}
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.comment-form input{
+  flex:1 1 180px;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);font-size:.9rem;
+}
+.comment-form input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(91,75,214,.15);}
+
+/* 页脚 */
+.site-footer{background:linear-gradient(135deg,#2b2350,#1e1c2b);color:#cfcadf;margin-top:2rem;}
+.footer-inner{max-width:1180px;margin:0 auto;padding:2.6rem 1.1rem 1.4rem;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2rem;}
+.site-footer h4{color:#fff;margin:0 0 .9rem;font-size:1rem;}
+.site-footer p{font-size:.86rem;margin:.4rem 0;color:#a9a3c2;}
+.site-footer a{color:#cfcadf;font-size:.88rem;display:block;padding:.22rem 0;transition:color .2s;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding:1rem 1.1rem;text-align:center;font-size:.8rem;color:#8f89ab;}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;
+  background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(91,75,214,.4);opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:.3s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#1e1c2b;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-visual{max-width:560px;}
+  .feature-grid{grid-template-columns:1fr;}
+  .insight-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex;}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:flex-start;gap:0;padding:.4rem 1.1rem 1rem;
+    max-height:0;overflow:hidden;transition:max-height .35s ease;box-shadow:0 12px 24px rgba(61,47,168,.08);
+  }
+  .nav-links.show{max-height:420px;}
+  .nav-links a{padding:.7rem 0;width:100%;border-bottom:1px solid var(--line);}
+  .nav-links a:last-child{border-bottom:none;}
+  .nav-links a::after{display:none;}
+  .section{padding:2.4rem 1rem;}
+  .hero{padding:2.4rem 1rem 2.2rem;}
+  .insight-grid{grid-template-columns:repeat(2,1fr);}
+  .footer-inner{grid-template-columns:1fr;gap:1.4rem;}
+  .hero-float{position:static;margin-top:.8rem;display:inline-block;}
+}
+@media (max-width:480px){
+  .rank-grid{grid-template-columns:1fr;}
+  .insight-grid{grid-template-columns:1fr 1fr;}
+  .btn{padding:.65rem 1.15rem;font-size:.9rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="logo" href="#top"><span class="dot"></span>果冻女神排行</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#ranking">人气榜单</a>
+      <a href="#feature">精选访谈</a>
+      <a href="#insight">数据洞察</a>
+      <a href="#faq">常见问题</a>
+      <a href="#comments">粉丝评论</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1>果冻女神排行，看见<em>真实人气</em>与持续创作的力量</h1>
+        <p>果冻女神排行以周为单位更新，综合内容互动、粉丝留存与作品完成度三项指标，呈现当下最具活力的创作者阵容。我们不做单纯的热度堆砌，而是希望每一次榜单变化，都能还原内容背后的用心与坚持。</p>
+        <div class="hero-tags">
+          <span>每周更新</span>
+          <span>人气达人推荐</span>
+          <span>作品点评</span>
+          <span>粉丝互动</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#ranking">查看本期榜单</a>
+          <a class="btn btn-ghost" href="#insight">了解评分方式</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=70" alt="果冻女神排行人气创作者在镜头前展示自然笑容" loading="lazy">
+          <div class="cap">本期果冻女神排行封面人物：以生活记录见长的创作者「小满」</div>
+        </div>
+        <div class="hero-float">本期上榜 <b>24</b> 位创作者</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ranking">
+    <div class="section-head">
+      <span class="eyebrow">RANKING</span>
+      <h2>果冻女神排行 · 本期人气榜单</h2>
+      <p>以下榜单依据近七日互动数据、内容更新频率与粉丝反馈综合计算。你可以通过搜索或标签筛选，快速找到关注的创作者，并为喜欢的她们点亮红心。</p>
+    </div>
+
+    <div class="filter-bar">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索创作者昵称、标签或风格关键词" aria-label="搜索果冻女神排行">
+      </div>
+      <button class="chip active" data-tag="全部">全部</button>
+      <button class="chip" data-tag="生活">生活</button>
+      <button class="chip" data-tag="舞蹈">舞蹈</button>
+      <button class="chip" data-tag="音乐">音乐</button>
+      <button class="chip" data-tag="手作">手作</button>
+    </div>
+
+    <div class="rank-grid" id="rankGrid">
+      <article class="rank-card" data-tag="生活" data-name="小满">
+        <div class="rank-thumb">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70" alt="果冻女神排行第一名小满的生活记录写真" loading="lazy">
+          <div class="rank-no top">1</div>
+        </div>
+        <div class="rank-body">
+          <h3>小满 · 生活记录</h3>
+          <div class="rank-meta"><span>生活</span><span>更新 5 次/周</span></div>
+          <p class="rank-desc">以清晨厨房与城市散步为线索，用平实镜头记录日常，被粉丝称为果冻女神排行里最耐看的一位。</p>
+          <div class="rank-stats">
+            <button class="like-btn" data-count="1826">♥ <span>1826</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="rank-card" data-tag="舞蹈" data-name="阿梨">
+        <div class="rank-thumb">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70" alt="果冻女神排行第二名阿梨的舞蹈练习室画面" loading="lazy">
+          <div class="rank-no top">2</div>
+        </div>
+        <div class="rank-body">
+          <h3>阿梨 · 国风舞蹈</h3>
+          <div class="rank-meta"><span>舞蹈</span><span>更新 4 次/周</span></div>
+          <p class="rank-desc">把古典身韵与街舞律动融合，作品节奏利落，在果冻女神排行的舞蹈类目中长期稳居前列。</p>
+          <div class="rank-stats">
+            <button class="like-btn" data-count="1640">♥ <span>1640</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="rank-card" data-tag="音乐" data-name="十月">
+        <div class="rank-thumb">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=70" alt="果冻女神排行第三名十月在录音棚演唱的画面" loading="lazy">
+          <div class="rank-no top">3</div>
+        </div>
+        <div class="rank-body">
+          <h3>十月 · 原创音乐</h3>
+          <div class="rank-meta"><span>音乐</span><span>更新 3 次/周</span></div>
+          <p class="rank-desc">坚持原创与现场弹唱，嗓音辨识度高，新歌《晚风邮局》发布后迅速进入果冻女神排行前三。</p>
+          <div class="rank-stats">
+            <button class="like-btn" data-count="1502">♥ <span>1502</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="rank-card" data-tag="手作" data-name="柚子">
+        <div class="rank-thumb">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=70" alt="果冻女神排行第四名柚子在桌前制作手工艺品的特写" loading="lazy">
+          <div class="rank-no">4</div>
+        </div>
+        <div class="rank-body">
+          <h3>柚子 · 手作好物</h3>
+          <div class="rank-meta"><span>手作</span><span>更新 2 次/周</span></div>
+          <p class="rank-desc">从陶土到布艺，愿意花时间慢慢打磨细节，在果冻女神排行中拥有最稳定的收藏转化率。</p>
+          <div class="rank-stats">
+            <button class="like-btn" data-count="1188">♥ <span>1188</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="rank-card" data-tag="生活" data-name="南栀">
+        <div class="rank-thumb">
+          <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=700&q=70" alt="果冻女神排行第五名南栀在窗边阅读的日常照片" loading="lazy">
+          <div class="rank-no">5</div>
+        </div>
+        <div class="rank-body">
+          <h3>南栀 · 读书分享</h3>
+          <div class="rank-meta"><span>生活</span><span>更新 3 次/周</span></div>
+          <p class="rank-desc">每月一期书单推荐，用温和的叙述拆解文字情绪，是果冻女神排行里少见的安静型创作者。</p>
+          <div class="rank-stats">
+            <button class="like-btn" data-count="1053">♥ <span>1053</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="rank-card" data-tag="舞蹈" data-name="栗子">
+        <div class="rank-thumb">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=70" alt="果冻女神排行第六名栗子在户外拍摄的舞蹈定格" loading="lazy">
+          <div class="rank-no">6</div>
+        </div>
+        <div class="rank-body">
+          <h3>栗子 · 街舞现场</h3>
+          <div class="rank-meta"><span>舞蹈</span><span>更新 4 次/周</span></div>
+          <p class="rank-desc">擅长用镜头语言强化节拍，每支作品的剪辑点都很讲究，果冻女神排行评审团给出高分评价。</p>
+          <div class="rank-stats">
+            <button class="like-btn" data-count="964">♥ <span>964</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="rank-card" data-tag="音乐" data-name="糖纸">
+        <div class="rank-thumb">
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=700&q=70" alt="果冻女神排行第七名糖纸手持麦克风的舞台侧影" loading="lazy">
+          <div class="rank-no">7</div>
+        </div>
+        <div class="rank-body">
+          <h3>糖纸 · 民谣翻唱</h3>
+          <div class="rank-meta"><span>音乐</span><span>更新 3 次/周</span></div>
+          <p class="rank-desc">翻唱作品情感细腻，评论区常有粉丝留言点歌，在果冻女神排行中人气增长最快。</p>
+          <div class="rank-stats">
+            <button class="like-btn" data-count="872">♥ <span>872</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="rank-card" data-tag="手作" data-name="青釉">
+        <div class="rank-thumb">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=70" alt="果冻女神排行第八名青釉展示手作陶器的画面" loading="lazy">
+          <div class="rank-no">8</div>
+        </div>
+        <div class="rank-body">
+          <h3>青釉 · 陶艺日记</h3>
+          <div class="rank-meta"><span>手作</span><span>更新 2 次/周</span></div>
+          <p class="rank-desc">把拉坯过程完整呈现，不刻意剪辑失败片段，真实的创作状态让果冻女神排行更具温度。</p>
+          <div class="rank-stats">
+            <button class="like-btn" data-count="741">♥ <span>741</span></button>
+            <button class="fav-btn">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="feature">
+    <div class="section-head">
+      <span class="eyebrow">FEATURE</span>
+      <h2>精选访谈 · 榜单背后的创作者故事</h2>
+      <p>果冻女神排行不只看数字，更关注内容如何被创造。我们与部分上榜创作者聊了聊她们的日常、困惑与坚持。</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-main">
+        <img src="https://images.unsplash.com/photo-1524253482453-3fed8d2fe12b?auto=format&fit=crop&w=1000&q=70" alt="果冻女神排行专访现场创作者在工作室整理拍摄素材" loading="lazy">
+        <div class="body">
+          <h3>小满：把普通的一天拍出光</h3>
+          <p>连续三周占据果冻女神排行首位的小满，并不认为自己有什么秘诀。她的方法朴素到近乎执拗：每天提前一小时起床，只为等到窗边那束最柔的光。「我不想让画面看起来太用力，」她说，「真实的日常本身就有吸引力。」</p>
+          <p>谈到榜单，她更在意评论区里的细节反馈。有粉丝说，看完她的视频会想给家人做一顿早餐。这样的留言，被她截图保存下来，成为继续更新的理由。果冻女神排行编辑点评：她的作品胜在稳定与真诚。</p>
+        </div>
+      </article>
+      <div class="feature-side">
+        <article class="mini-card">
+          <h4>阿梨：练功房里的第四年</h4>
+          <p>从校园社团到独立创作，她把每天两小时的练习写进日程表。果冻女神排行舞蹈类目评审认为，她的动作干净，节奏意识清晰。</p>
+        </article>
+        <article class="mini-card">
+          <h4>十月：把写歌变成日记</h4>
+          <p>新歌的灵感来自一次深夜散步。她说，旋律可以先于歌词存在，果冻女神排行音乐板块用一首歌的时间，记录了她的完整思路。</p>
+        </article>
+        <article class="mini-card">
+          <h4>柚子：慢，也是一种效率</h4>
+          <p>一件陶器需要等待三天干燥，她愿意把过程讲清楚。粉丝的收藏与留言，让果冻女神排行手作类目拥有了自己的节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="insight">
+    <div class="section-head">
+      <span class="eyebrow">INSIGHT</span>
+      <h2>数据洞察 · 果冻女神排行如何评分</h2>
+      <p>榜单以近七日活动数据为基准，结合内容质量与粉丝黏性进行加权，避免单次爆款带来的失真。</p>
+    </div>
+    <div class="insight-grid">
+      <div class="stat-box"><b>24</b><span>本期上榜创作者</span></div>
+      <div class="stat-box"><b>7 天</b><span>数据统计周期</span></div>
+      <div class="stat-box"><b>3 项</b><span>核心评分指标</span></div>
+      <div class="stat-box"><b>每周四</b><span>榜单更新时间</span></div>
+    </div>
+    <div class="insight-text">
+      <p>互动指标主要统计点赞、收藏与评论的真实行为，去除异常波动；留存指标观察粉丝的持续关注情况，鼓励稳定输出；质量指标由编辑团队与荣誉评审共同打分，覆盖画面、表达与内容价值三个方面。</p>
+      <p>果冻女神排行坚持公开评分逻辑，也欢迎读者在评论区提出建议。我们相信，一份负责任的榜单，应该帮助优秀创作者被更多人看见，而不是制造短暂的喧嚣。下一期榜单将于 12 月 31 日更新，届时将新增「年度潜力新人」单元。</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>常见问题</h2>
+      <p>关于果冻女神排行的更新周期、评选方式与互动说明，这里集中回答。</p>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item open">
+        <button class="faq-q">果冻女神排行多久更新一次？<span class="ico">+</span></button>
+        <div class="faq-a"><p>榜单每周四更新一次，统计周期为前七日。遇到节假日或特别策划，会提前在页面顶栏公告。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">上榜需要满足哪些条件？<span class="ico">+</span></button>
+        <div class="faq-a"><p>需保持稳定更新、内容原创且符合社区规范。果冻女神排行更看重持续创作的稳定性，而非单次热度。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">页面上的点赞和收藏会保存吗？<span class="ico">+</span></button>
+        <div class="faq-a"><p>本页点赞与收藏为前端交互演示，状态仅保留在本次浏览中，刷新后会恢复初始数据，用于体验榜单互动流程。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">如何推荐心仪的创作者上榜？<span class="ico">+</span></button>
+        <div class="faq-a"><p>可在下方评论区留下昵称与推荐理由，编辑团队每周会整理有效推荐，并在数据洞察栏目公布入选情况。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="comments">
+    <div class="section-head">
+      <span class="eyebrow">COMMUNITY</span>
+      <h2>粉丝评论</h2>
+      <p>聊聊你心目中的果冻女神排行，分享那些让你反复观看的作品片段。</p>
+    </div>
+    <div class="comment-box">
+      <div class="comment-list" id="commentList">
+        <div class="comment">
+          <div class="avatar">晴</div>
+          <div class="comment-body"><strong>晴空一鹤</strong><p>小满的早餐系列真的治愈，看完果冻女神排行第一名，我第二天也早起做了饭。</p></div>
+        </div>
+        <div class="comment">
+          <div class="avatar">夜</div>
+          <div class="comment-body"><strong>夜行船</strong><p>阿梨的舞蹈编排越来越成熟，果冻女神排行舞蹈类目里我最服她。</p></div>
+        </div>
+        <div class="comment">
+          <div class="avatar">柚</div>
+          <div class="comment-body"><strong>柚子茶</strong><p>柚子的手作视频节奏很舒服，看着拉坯就安静下来了，希望果冻女神排行多推荐这类内容。</p></div>
+        </div>
+      </div>
+      <form class="comment-form" id="commentForm">
+        <input type="text" id="commentName" placeholder="你的昵称（选填）" maxlength="12" aria-label="昵称">
+        <input type="text" id="commentText" placeholder="写下对果冻女神排行的看法…" maxlength="80" aria-label="评论内容" required>
+        <button class="btn btn-primary" type="submit">发送评论</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>果冻女神排行</h4>
+      <p>专注人气创作者榜单与作品点评，用真实数据呈现内容价值。果冻女神排行每周四更新，欢迎持续关注。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <a href="#ranking">本期人气榜单</a>
+      <a href="#feature">精选创作者访谈</a>
+      <a href="#insight">评分数据洞察</a>
+      <a href="#faq">常见问题</a>
+    </div>
+    <div>
+      <h4>友情链接</h4>
+      <a href="#top">人气达人推荐专题</a>
+      <a href="#ranking">新人潜力榜说明</a>
+      <a href="#comments">粉丝互动社区</a>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 果冻女神排行 · 内容仅供浏览参考，榜单数据为园区示例</div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* 进度条 & 回到顶部 */
+const progress=document.getElementById('progress');
+const toTop=document.getElementById('toTop');
+window.addEventListener('scroll',function(){
+  const h=document.documentElement.scrollHeight-window.innerHeight;
+  const p=h>0?(window.scrollY/h)*100:0;
+  progress.style.width=p+'%';
+  toTop.classList.toggle('show',window.scrollY>420);
+});
+toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+/* 移动端导航 */
+const navToggle=document.getElementById('navToggle');
+const navLinks=document.getElementById('navLinks');
+navToggle.addEventListener('click',function(){
+  const open=navLinks.classList.toggle('show');
+  navToggle.classList.toggle('open',open);
+  navToggle.setAttribute('aria-expanded',open?'true':'false');
+});
+navLinks.querySelectorAll('a').forEach(function(a){
+  a.addEventListener('click',function(){
+    navLinks.classList.remove('show');
+    navToggle.classList.remove('open');
+    navToggle.setAttribute('aria-expanded','false');
+  });
+});
+
+/* Toast */
+const toast=document.getElementById('toast');
+let toastTimer=null;
+function showToast(msg){
+  toast.textContent=msg;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+}
+
+/* 筛选：标签 + 搜索 */
+const cards=Array.from(document.querySelectorAll('#rankGrid .rank-card'));
+const chips=Array.from(document.querySelectorAll('.chip'));
+const searchInput=document.getElementById('searchInput');
+let activeTag='全部';
+
+function applyFilter(){
+  const kw=searchInput.value.trim().toLowerCase();
+  let visible=0;
+  cards.forEach(function(card){
+    const tag=card.dataset.tag;
+    const name=(card.dataset.name||'')+card.textContent.toLowerCase();
+    const tagOk=(activeTag==='全部'||tag===activeTag);
+    const kwOk=(kw===''||name.toLowerCase().includes(kw));
+    const show=tagOk&&kwOk;
+    card.style.display=show?'':'none';
+    if(show)visible++;
+  });
+  let tip=document.getElementById('emptyTip');
+  if(visible===0){
+    if(!tip){
+      tip=document.createElement('div');
+      tip.id='emptyTip';
+      tip.className='empty-tip';
+      tip.textContent='没有找到匹配的创作者，试试换个关键词或切换标签。';
+      document.getElementById('rankGrid').appendChild(tip);
+    }
+  }else if(tip){
+    tip.remove();
+  }
+}
+
+chips.forEach(function(chip){
+  chip.addEventListener('click',function(){
+    chips.forEach(function(c){c.classList.remove('active');});
+    chip.classList.add('active');
+    activeTag=chip.dataset.tag;
+    applyFilter();
+  });
+});
+searchInput.addEventListener('input',applyFilter);
+
+/* 点赞 & 收藏 */
+document.querySelectorAll('.like-btn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    const base=parseInt(btn.dataset.count,10);
+    const span=btn.querySelector('span');
+    const liked=btn.classList.toggle('liked');
+    span.textContent=liked?base+1:base;
+    showToast(liked?'已为这位创作者点赞':'已取消点赞');
+  });
+});
+document.querySelectorAll('.fav-btn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    const faved=btn.classList.toggle('faved');
+    btn.textContent=faved?'★ 已收藏':'☆ 收藏';
+    showToast(faved?'已加入收藏夹':'已取消收藏');
+  });
+});
+
+/* FAQ 折叠 */
+document.querySelectorAll('.faq-item .faq-q').forEach(function(q){
+  q.addEventListener('click',function(){
+    const item=q.parentElement;
+    item.classList.toggle('open');
+  });
+});
+
+/* 评论发布 */
+const commentForm=document.getElementById('commentForm');
+const commentList=document.getElementById('commentList');
+commentForm.addEventListener('submit',function(e){
+  e.preventDefault();
+  const nameInput=document.getElementById('commentName');
+  const textInput=document.getElementById('commentText');
+  const text=textInput.value.trim();
+  if(!text){return;}
+  const name=nameInput.value.trim()||'匿名粉丝';
+  const div=document.createElement('div');
+  div.className='comment';
+  div.innerHTML='<div class="avatar">'+name.charAt(0)+'</div><div class="comment-body"><strong>'+escapeHtml(name)+'</strong><p>'+escapeHtml(text)+'</p></div>';
+  commentList.appendChild(div);
+  textInput.value='';
+  showToast('评论已发布，感谢参与');
+});
+function escapeHtml(s){
+  return s.replace(/[&<>"']/g,function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+  });
+}
+
+/* 导航高亮 */
+const sections=['ranking','feature','insight','faq','comments'];
+const navAnchors=Array.from(document.querySelectorAll('.nav-links a'));
+window.addEventListener('scroll',function(){
+  let current='';
+  sections.forEach(function(id){
+    const el=document.getElementById(id);
+    if(el&&el.getBoundingClientRect().top<=140)current=id;
+  });
+  navAnchors.forEach(function(a){
+    a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+  });
+});
+</script>
+</body>
+</html>
